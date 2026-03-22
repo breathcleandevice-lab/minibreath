@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BreathClean | Know the Air You Breathe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme">
+    <canvas id="particleBg"></canvas>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container container">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="BreathClean Logo">
+                <span>BreathClean</span>
+            </a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#solution">Hardware</a>
+                <a href="#ai-engine">AI Engine</a>
+                <a href="#smart-context">Context</a>
+                <a href="#specs">Specs</a>
+                <a href="#app">App</a>
+                <a href="#feedback">Feedback</a>
+                <a href="#contact" class="btn-primary mobile-btn">Get in Touch</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn-primary desktop-btn">Get in Touch</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-text text-left active-on-scroll fade-left">
+                    <span class="badge glow-green">Smart Environmental Intelligence</span>
+                    <h1>Know the Air You Breathe<br><span>with MiniBreath</span></h1>
+                    <p>MiniBreath by BreathClean is a compact, high-precision environmental monitoring device that continuously analyzes invisible threats. It doesn't just tell you what's wrong—it tells you exactly what to do. Real-time air quality intelligence, delivered directly to your smartphone.</p>
+                </div>
+                <div class="hero-visual active-on-scroll fade-right device-visual">
+                    <img src="assets/device.png" alt="MiniBreath Device" class="device-float main-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gradient-light solution-stacked" id="solution">
+            <div class="container hero-grid align-center">
+                <div class="text-left active-on-scroll fade-right">
+                    <span class="badge">Our Solution</span>
+                    <h2>Meet <span>MiniBreath</span></h2>
+                    <p>MiniBreath is a portable air quality monitoring device designed to continuously analyze your surroundings. It provides a complete picture of air quality by measuring 7 critical parameters simultaneously.</p>
+                    <ul class="check-list mt-4">
+                        <li>✔️ Compact, portable, and easy to use</li>
+                        <li>✔️ Designed for continuous 24/7 monitoring</li>
+                        <li>✔️ Built for both indoor and outdoor environments</li>
+                        <li>✔️ Convenient wireless charging base included</li>
+                    </ul>
+                </div>
+                <div class="device-visual-small text-center active-on-scroll fade-left">
+                    <img src="assets/device.png" alt="Portable MiniBreath" class="shadow-img main-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="dark-theme glass-section" id="sensors">
+            <div class="container">
+                <div class="text-center mb-5 max-w-700 mx-auto active-on-scroll fade-up">
+                    <span class="badge dark-badge">Hardware Technology</span>
+                    <h2>4 Sensors & PCB Design</h2>
+                    <p>Precision environmental monitoring is powered by a custom circuit board with proper sensor placement and airflow design for efficient sampling, reliable wireless communication, and low power consumption.</p>
+                </div>
+
+                <div class="pcb-showcase hero-grid align-center mb-5">
+                    <div class="visual-box text-center active-on-scroll fade-left">
+                        <img src="assets/pcb.png" alt="BreathClean PCB" class="responsive-pcb glow-green-border shadow-img pcb-image">
+                    </div>
+                    <div class="pcb-details active-on-scroll fade-right text-left">
+                        <ul class="pcb-tech-list">
+                            <li><span class="dot emerald"></span> <strong>ZMOD4410AI1V</strong> – Indoor Gas (VOCs)</li>
+                            <li><span class="dot turquoise"></span> <strong>ZMOD4510AI1V</strong> – Outdoor Pollution (Ozone)</li>
+                            <li><span class="dot white"></span> <strong>HS4001</strong> – Temp & Humidity</li>
+                            <li><span class="dot purple"></span> <strong>PMSA003</strong> – Particulate Matter</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white" id="ai-engine">
+            <div class="container text-center max-w-700 mx-auto active-on-scroll fade-up">
+                <span class="badge">The Brain</span>
+                <h2>Total Clarity.<br><span>Zero Guesswork.</span></h2>
+                <p>BreathClean runs 17 localized AI modules to give you plain English answers, not just confusing charts.</p>
+            </div>
+
+            <div class="container grid-3 mt-5">
+                <div class="app-info-card active-on-scroll fade-up">
+                    <h4>BreathScore™</h4>
+                    <p class="text-light-dark"><strong>One number. Total clarity.</strong><br>A live 0–100 score that fuses four global air quality standards (EPA, WHO, CAQI, and CPCB) into a single honest number. Updated every 10 seconds.</p>
+                </div>
+                <div class="app-info-card active-on-scroll fade-up">
+                    <h4>Smart Verdict Engine</h4>
+                    <p class="text-light-dark"><strong>Plain English. Every 10 seconds.</strong><br>Not graphs. Just one sentence telling you what to do right now. Over 40 distinct real-world messages guiding your actions.</p>
+                </div>
+                <div class="app-info-card active-on-scroll fade-up">
+                    <h4>Source Fingerprinting</h4>
+                    <p class="text-light-dark"><strong>Not "air is bad." But why it's bad.</strong><br>BreathClean analyses the chemical signature of your air and names the culprit directly.</p>
+                    <div class="param-tags mt-2 compact-tags">
+                        <span class="p-tag">Incense</span> <span class="p-tag">Cigarette</span> 
+                        <span class="p-tag">Cooking</span> <span class="p-tag">Traffic</span>
+                    </div>
+                </div>
+                <div class="app-info-card active-on-scroll fade-up">
+                    <h4>Dual Spike Detection</h4>
+                    <p class="text-light-dark"><strong>Catches it in seconds.</strong><br>Instant threshold spikes fire the moment pollutants cross danger lines. Delta spikes detect rapid rises even at moderate levels.</p>
+                </div>
+                <div class="app-info-card active-on-scroll fade-up">
+                    <h4>Z-Score Anomaly Detection</h4>
+                    <p class="text-light-dark"><strong>Statistically impossible to fool.</strong><br>Maintains a 60-minute rolling history and flags readings that are statistically unusual for your specific environment.</p>
+                </div>
+                <div class="app-info-card active-on-scroll fade-up">
+                    <h4>Synergy Risk Engine</h4>
+                    <p class="text-light-dark"><strong>Combining threats.</strong><br>6 dangerous combinations monitored simultaneously. E.g., PM2.5 + NO₂ traffic mix is flagged as significantly more harmful than either alone.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gradient-light" id="smart-context">
+            <div class="container text-center max-w-700 mx-auto active-on-scroll fade-up">
+                <span class="badge">Contextual Intelligence</span>
+                <h2>Adapts to <span>Your Life</span></h2>
+                <p>The device learns your habits, schedules, and specific environment to give advice that actually makes sense for you.</p>
+            </div>
+
+            <div class="container grid-4 mt-5">
+                <div class="glass-card active-on-scroll fade-up">
+                    <h4>Ventilation Opportunity</h4>
+                    <p class="text-light-dark">Scored 0–100 every 10 seconds. Weighs indoor vs outdoor air, time of day, and traffic to tell you exactly when opening a window helps.</p>
+                </div>
+                <div class="glass-card active-on-scroll fade-up">
+                    <h4>Cooking Auto-Detect</h4>
+                    <p class="text-light-dark">Knows you're cooking before you tell it. Detects chemical signatures and automatically switches to cooking mode to prevent false alarms.</p>
+                </div>
+                <div class="glass-card active-on-scroll fade-up">
+                    <h4>Circadian Advisor</h4>
+                    <p class="text-light-dark">72 combinations of time-of-day logic. It knows it's 11 PM and CO₂ is building, so it tells you to crack the bedroom window before sleep.</p>
+                </div>
+                <div class="glass-card active-on-scroll fade-up">
+                    <h4>Occupancy Detection</h4>
+                    <p class="text-light-dark">CO₂ rise patterns reveal human presence. When people are detected, ventilation alerts become more urgent. Completely private.</p>
+                </div>
+                <div class="glass-card active-on-scroll fade-up">
+                    <h4>Personal Baselines</h4>
+                    <p class="text-light-dark">Calibrated to your home, not a lab. Over 2 hours, it learns your normal patterns to set appropriately different safety thresholds.</p>
+                </div>
+                <div class="glass-card active-on-scroll fade-up">
+                    <h4>Daily Exposure Memory</h4>
+                    <p class="text-light-dark">Your health doesn't reset between readings. Accumulates PM2.5 exposure across the entire day against WHO safety limits.</p>
+                </div>
+                <div class="glass-card active-on-scroll fade-up">
+                    <h4>Clearing Advisory</h4>
+                    <p class="text-light-dark">After a spike clears, it tracks particle settling in real time and estimates exactly how long until your air is normal.</p>
+                </div>
+                <div class="glass-card active-on-scroll fade-up">
+                    <h4>Sleep & Mold Intel</h4>
+                    <p class="text-light-dark">Real-time mold risk based on temp/humidity. Sleep quality scoring based on CO₂ so you wake up understanding your rest.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white" id="flow">
+            <div class="container text-center max-w-700 mx-auto active-on-scroll fade-up">
+                <span class="badge">Seamless Loop</span>
+                <h2>System Flow</h2>
+                <p>A continuous pipeline converting raw environmental data into actionable intelligence.</p>
+            </div>
+            
+            <div class="container system-flow-interactive mt-5 active-on-scroll fade-up">
+                <div class="flow-interactive-wrapper">
+                    <div class="flow-stage">
+                        <div class="flow-label">1. Environment</div>
+                        <p class="flow-description">Fine Dust, Gases, Ozone.</p>
+                    </div>
+                    <div class="flow-connector">→</div>
+                    <div class="flow-stage">
+                        <div class="flow-label">2. Collection</div>
+                        <p class="flow-description">4 Precision Sensors run 24/7.</p>
+                    </div>
+                    <div class="flow-connector">→</div>
+                    <div class="flow-stage">
+                        <div class="flow-label">3. AI Processing</div>
+                        <p class="flow-description">17 Modules analyze data locally.</p>
+                    </div>
+                    <div class="flow-connector">→</div>
+                    <div class="flow-stage">
+                        <div class="flow-label">4. Visuals</div>
+                        <p class="flow-description">Live app updates & LED feedback.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-light shadow-top-bottom" id="app">
+            <div class="container app-grid align-center gap-60">
+                <div class="visual-box text-center active-on-scroll fade-left">
+                    <img src="assets/AppScreen.png" alt="BreathClean App UI" class="app-mockup shadow-img">
+                </div>
+                <div class="text-left active-on-scroll fade-right">
+                    <span class="badge">User Interface</span>
+                    <h2>Intelligent Air Guardian <br>in <span>Your Pocket</span></h2>
+                    <p>The companion app transforms complex environmental data into meaningful health intelligence, designed for step-by-step user understanding.</p>
+                    
+                    <div class="app-info-grid mt-5">
+                        <div class="app-info-card active-on-scroll fade-up">
+                            <h4>Real-Time Monitoring</h4>
+                            <ul class="clean-list">
+                                <li>Displays AQI clearly</li>
+                                <li>Shows all key parameters live</li>
+                                <li>Color indicators (Good / Moderate / Poor)</li>
+                            </ul>
+                        </div>
+                        <div class="app-info-card active-on-scroll fade-up">
+                            <h4>Parameters Tracked</h4>
+                            <ul class="clean-list parameters-tracked">
+                                <li><strong>PM1.0, PM2.5, PM10</strong></li>
+                                <li><strong>Temperature</strong></li>
+                                <li><strong>Humidity</strong></li>
+                                <li><strong>VOC levels</strong></li>
+                                <li><strong>Ozone</strong></li>
+                            </ul>
+                        </div>
+                        <div class="app-info-card active-on-scroll fade-up">
+                            <h4>Trends & History</h4>
+                            <ul class="clean-list">
+                                <li>Tracks data over time</li>
+                                <li>Shows daily and weekly patterns</li>
+                                <li>Calculates personalized health score</li>
+                                <li>Calculates breathable air percentage</li>
+                            </ul>
+                        </div>
+                        <div class="app-info-card active-on-scroll fade-up">
+                            <h4>Smart Alerts</h4>
+                            <ul class="clean-list">
+                                <li>Notifies when air quality drops</li>
+                                <li>Helps users take action quickly</li>
+                                <li>Delivers actionable respiratory advice</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="dark-theme glass-section" id="led-engine">
+            <div class="container hero-grid align-center">
+                <div class="text-left active-on-scroll fade-right">
+                    <span class="badge dark-badge">Hardware Interface</span>
+                    <h2>The 4-Layer <span>LED Engine</span></h2>
+                    <p>Speaks fluently. Even at 3 AM. A sophisticated multi-layered lighting system communicates air status instantly without needing your phone.</p>
+                    
+                    <div class="led-layer-list mt-4">
+                        <div class="led-layer">
+                            <h4>1. Breathing Glow</h4>
+                            <p>Breathes in and out like lungs. Speed equals CO₂ level. Color equals BreathScore.</p>
+                            <div class="led-colors mt-2">
+                                <span class="dot" style="background:#0284c7; box-shadow:0 0 8px #0284c7;"></span> Excellent
+                                <span class="dot" style="background:#a3e635; box-shadow:0 0 8px #a3e635; margin-left:10px;"></span> Good
+                                <span class="dot" style="background:#ea580c; box-shadow:0 0 8px #ea580c; margin-left:10px;"></span> Poor
+                                <span class="dot" style="background:#dc2626; box-shadow:0 0 8px #dc2626; margin-left:10px;"></span> Hazard
+                            </div>
+                        </div>
+                        <div class="led-layer mt-3">
+                            <h4>2. Cause Heartbeat</h4>
+                            <p>A lub-dub pulse every 3 breath cycles. Color tells you the culprit: Teal (CO₂), Amber-Red (Particles), Violet (Ozone), Magenta (VOCs).</p>
+                        </div>
+                        <div class="led-layer mt-3">
+                            <h4>3. Spike Flash</h4>
+                            <p>Three sharp white flashes the instant a spike is detected. Impossible to miss.</p>
+                        </div>
+                        <div class="led-layer mt-3">
+                            <h4>4. Hazardous Throb</h4>
+                            <p>Fast crimson pulse at risk level 6. This is the leave-the-room signal. Overrides everything.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="active-on-scroll fade-left">
+                    <div class="glass-card mb-4">
+                        <h4 class="text-white">Health Profiles</h4>
+                        <p class="light-text mb-3">Stricter safety parameters for those who need it most. Switch profiles instantly in the app.</p>
+                        <ul class="clean-list">
+                            <li><strong>Normal:</strong> Standard thresholds</li>
+                            <li><strong>Elderly:</strong> 30% tighter</li>
+                            <li><strong>Child:</strong> 28% tighter</li>
+                            <li><strong>Pregnant:</strong> 32% tighter</li>
+                            <li><strong>Asthma:</strong> 35% tighter</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white" id="specs">
+            <div class="container text-center max-w-700 mx-auto active-on-scroll fade-up">
+                <span class="badge">Hardware & Software Specifications</span>
+                <h2>Complete <span>Air Intelligence.</span></h2>
+            </div>
+
+            <div class="container hero-grid mt-5">
+                <div class="glass-card bg-gradient-light active-on-scroll fade-right" style="align-self: start;">
+                    <h3 style="font-size: 2rem; margin-bottom: 10px;">Absolute Privacy. Always.</h3>
+                    <p class="text-light-dark" style="font-size: 1.1rem; font-weight: 500; margin-bottom: 20px;">No Wi-Fi. No cloud. No account.</p>
+                    <p class="text-light-dark">All 17 AI modules run entirely on-device. Your air quality data never leaves your home. No subscription. No fees. Ever.</p>
+                    <div class="mt-4">
+                        <span class="p-tag" style="background: var(--primary-emerald); color: white;">100% Offline Processing</span>
+                        <span class="p-tag" style="background: var(--primary-dark); color: white;">Zero Subscriptions</span>
+                    </div>
+                </div>
+
+                <div class="spec-table-wrapper active-on-scroll fade-left">
+                    <div class="spec-row">
+                        <span class="spec-label">Particle Sensor</span>
+                        <span class="spec-value">PM1 / PM2.5 / PM10 (Laser precision)</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Indoor Gas</span>
+                        <span class="spec-value">CO₂, TVOC, Ethanol, IAQ score</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Outdoor Gas</span>
+                        <span class="spec-value">NO₂, Ozone, Outdoor AQI</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Climate Sensor</span>
+                        <span class="spec-value">Temp, Humidity, Dew point, Heat index</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">AI Modules</span>
+                        <span class="spec-value">17 running purely on-device</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">AQ Standards Fused</span>
+                        <span class="spec-value">4 (EPA, WHO, CAQI, CPCB)</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">LED Engine</span>
+                        <span class="spec-value">4-layer sinusoidal multi-color</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Connectivity</span>
+                        <span class="spec-value">Bluetooth Low Energy (BLE)</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Power & Charging</span>
+                        <span class="spec-value">Wireless Charging Base / USB-C</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="feedback-section bg-gradient-light shadow-top-bottom" id="feedback">
+            <div class="container text-center max-w-700 mx-auto active-on-scroll fade-up">
+                <span class="badge">Community Voice</span>
+                <h2>GIVE US YOUR FEEDBACK</h2>
+                <p class="mb-5 section-subtitle">Share opinions, rate the device, and suggest improvements. We really appreciate your time and help in making BreathClean better.</p>
+                
+                <div class="form-wrapper shadow-img">
+                    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScc_OVoEqnEN9tdSqK7XJZ8o5fwnvC9OPevzWHXYCe1sELPUw/viewform?embedded=true" width="100%" height="900" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer dark-theme">
+        <div class="container footer-grid align-center">
+            <div class="footer-brand active-on-scroll fade-left">
+                <div class="logo light-logo">
+                    <img src="assets/logo.png" alt="BreathClean Logo">
+                    <span>BreathClean</span>
+                </div>
+                <p class="light-text mt-3">One device. Complete air intelligence.</p>
+            </div>
+            <div class="footer-contact text-left active-on-scroll fade-right">
+                <h4 class="text-white">Contact Us</h4>
+                <div class="contact-card mt-3 glass-card">
+                    <strong> Email:</strong> breathcleandevice@gmail.com
+                </div>
+                <div class="contact-card mt-4 glass-card">
+                    <strong> Mobile:</strong> +91 97307 88232
+                </div>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom text-center mt-5">
+            <p>© 2026 BreathClean. MiniBreath™ — Intelligence in Air Quality.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
